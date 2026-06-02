@@ -18,7 +18,7 @@ jobs:
         uses: actions@v4 
 
       - name: display current branch
-        uses: echo "workflow running on branch ${{github.ref_name}}"
+        uses: echo "workflow running on branch ${{ github.ref_name }}"
 
       - name: validation
         run: echo "validation completed"
